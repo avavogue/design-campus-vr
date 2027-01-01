@@ -14,4 +14,5 @@
 | `index.html` | 展覽網站本體 |
 | `home*.mp4` | 首頁背景影片（`-p` 為手機直式） |
 | `trailer*.mp4` | 造型設計解說預告片 |
+| `cover.jpg` | 分享連結的預覽圖 |
 | `souvenir*.pdf` | 紀念書冊 |
